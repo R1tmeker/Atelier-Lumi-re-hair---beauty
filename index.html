@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Lumière — Парикмахерская</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="logo">
+        Atelier Lumière
+        <span>hair & beauty</span>
+      </div>
+      <nav>
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Онлайн запись</a>
+      </nav>
+      <button class="btn btn-primary" data-open-modal>Записаться онлайн</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="home">
+      <div>
+        <div class="hero__tag">Новый уровень ухода за волосами</div>
+        <h1>Текстура, блеск и форма — мы создаем образ с характером</h1>
+        <p class="hero__text">
+          Авторские стрижки, окрашивание и spa-уход в камерной атмосфере.
+          Работаем только на премиальных брендах, уделяя внимание каждой детали, чтобы вы выходили с идеально собранным образом.
+        </p>
+        <div class="hero__actions">
+          <button class="btn btn-primary" data-open-modal>Записаться онлайн</button>
+          <a class="btn" href="#services">Посмотреть услуги</a>
+        </div>
+        <div class="hero__meta">
+          <div class="pill"><strong>10+ лет</strong>опыта мастеров</div>
+          <div class="pill"><strong>Безопасное</strong>окрашивание и уход</div>
+          <div class="pill"><strong>В центре</strong>5 минут от метро</div>
+        </div>
+      </div>
+      <div class="hero__visual"></div>
+    </section>
+
+    <section id="services" class="reveal">
+      <div class="section-header">
+        <h2>Услуги и цены</h2>
+        <p>Подбираем технику под ваш тип волос и желаемый результат. Прозрачный прайс без скрытых доплат.</p>
+      </div>
+      <div class="grid services">
+        <div class="card">
+          <h3>Женская стрижка + укладка</h3>
+          <p>Диагностика, архитектура формы, финишная укладка.</p>
+          <div class="price">от 3200 ₽</div>
+        </div>
+        <div class="card">
+          <h3>Окрашивание / AirTouch</h3>
+          <p>Щадящие формулы, защита полотна, тонирование в тон.</p>
+          <div class="price">от 6500 ₽</div>
+        </div>
+        <div class="card">
+          <h3>Уход и блеск</h3>
+          <p>Восстановление, ботокс, кератин — подбираем по состоянию.</p>
+          <div class="price">от 3900 ₽</div>
+        </div>
+        <div class="card">
+          <h3>Мужская стрижка</h3>
+          <p>Чистые линии, проработка текстуры, оформление бороды.</p>
+          <div class="price">от 2400 ₽</div>
+        </div>
+        <div class="card">
+          <h3>Вечерние укладки</h3>
+          <p>Локоны, sleek, голливудская волна, стойкость до 12 часов.</p>
+          <div class="price">от 2800 ₽</div>
+        </div>
+        <div class="card">
+          <h3>SPA-уход за кожей головы</h3>
+          <p>Скраб, массаж, детокс и увлажнение для здорового роста.</p>
+          <div class="price">от 2600 ₽</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="reveal">
+      <div class="section-header">
+        <h2>Галерея работ</h2>
+        <p>Живая текстура, многослойный цвет, мягкий блеск — взгляните на наши свежие съемки.</p>
+      </div>
+      <div class="grid gallery">
+        <figure><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Стрижка и укладка"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Естественное окрашивание"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80" alt="Сложное окрашивание"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1504595403659-9088ce801e29?auto=format&fit=crop&w=800&q=80" alt="Укладка локоны"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="Голливудская волна"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=800&q=80" alt="Мужская стрижка"></figure>
+      </div>
+    </section>
+
+    <section id="reviews" class="reveal">
+      <div class="section-header">
+        <h2>Отзывы клиентов</h2>
+        <p>Нам важна обратная связь. Каждое посещение — персональный опыт без суеты.</p>
+      </div>
+      <div class="grid reviews">
+        <div class="card">
+          <div class="reviewer">
+            <div class="avatar">AN</div>
+            <div>
+              <strong>Анна Н.</strong>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+          <p class="quote">Первый раз за долгое время вышла со стрижкой, которую не нужно «доделывать» дома. Мастер подсказала уход, уложила без липкости.</p>
+        </div>
+        <div class="card">
+          <div class="reviewer">
+            <div class="avatar">DK</div>
+            <div>
+              <strong>Дмитрий К.</strong>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+          <p class="quote">Стрижка держит форму уже третий месяц, фейд аккуратный. Нравится атмосфера — спокойно, без очередей, кофе отличный.</p>
+        </div>
+        <div class="card">
+          <div class="reviewer">
+            <div class="avatar">MS</div>
+            <div>
+              <strong>Мария С.</strong>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+          <p class="quote">Делала AirTouch. Цвет получился мягкий, без желтизны. Работают на качественных составах, волос после салона блестит.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking reveal">
+      <div class="section-header">
+        <h2>Онлайн-запись</h2>
+        <p>Выберите дату, мастера и оставьте контакты — администратор подтвердит запись в течение 10 минут.</p>
+        <div class="badge-row">
+          <span class="pill-accent">Свободные окна сегодня</span>
+          <span class="pill-accent">Работаем с 10:00 до 22:00</span>
+        </div>
+      </div>
+      <div class="card">
+        <form class="booking-form">
+          <div>
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Как к вам обращаться" required>
+          </div>
+          <div>
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <div>
+            <label for="service">Услуга</label>
+            <select id="service" name="service">
+              <option>Женская стрижка</option>
+              <option>Окрашивание / AirTouch</option>
+              <option>Укладка</option>
+              <option>Мужская стрижка</option>
+              <option>SPA-уход</option>
+            </select>
+          </div>
+          <div>
+            <label for="master">Мастер</label>
+            <select id="master" name="master">
+              <option>Любой свободный</option>
+              <option>София — окрашивание</option>
+              <option>Алекс — барбер</option>
+              <option>Мила — стрижки</option>
+            </select>
+          </div>
+          <div>
+            <label for="date">Дата</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+          <div>
+            <label for="time">Время</label>
+            <input id="time" name="time" type="time" required>
+          </div>
+          <div>
+            <label for="note">Пожелания</label>
+            <textarea id="note" name="note" placeholder="Любимые референсы, особенности волос"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Отправить заявку</button>
+            <span class="pill">Подтверждение — за 10 минут</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Atelier Lumière — красота, которую хочется повторять. г. Москва, ул. Набережная, 12. Тел.: +7 (900) 000-00-00
+  </footer>
+
+  <div class="modal" id="bookingModal">
+    <div class="modal__content">
+      <button class="modal__close" data-close-modal aria-label="Закрыть">✕</button>
+      <h3 style="margin-bottom: 10px;">Записаться онлайн</h3>
+      <p style="color: var(--muted); margin-bottom: 12px;">Укажите удобное время — мы подтвердим в ближайшее время.</p>
+      <form class="booking-form modal-form">
+        <div>
+          <label for="name-modal">Имя</label>
+          <input id="name-modal" name="name" type="text" placeholder="Как к вам обращаться" required>
+        </div>
+        <div>
+          <label for="phone-modal">Телефон</label>
+          <input id="phone-modal" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+        </div>
+        <div>
+          <label for="service-modal">Услуга</label>
+          <select id="service-modal" name="service">
+            <option>Женская стрижка</option>
+            <option>Окрашивание / AirTouch</option>
+            <option>Укладка</option>
+            <option>Мужская стрижка</option>
+            <option>SPA-уход</option>
+          </select>
+        </div>
+        <div>
+          <label for="master-modal">Мастер</label>
+          <select id="master-modal" name="master">
+            <option>Любой свободный</option>
+            <option>София — окрашивание</option>
+            <option>Алекс — барбер</option>
+            <option>Мила — стрижки</option>
+          </select>
+        </div>
+        <div>
+          <label for="date-modal">Дата</label>
+          <input id="date-modal" name="date" type="date" required>
+        </div>
+        <div>
+          <label for="time-modal">Время</label>
+          <input id="time-modal" name="time" type="time" required>
+        </div>
+        <div>
+          <label for="note-modal">Пожелания</label>
+          <textarea id="note-modal" name="note" placeholder="Любимые референсы, особенности волос"></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Отправить заявку</button>
+          <span class="pill">Подтверждение — за 10 минут</span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
